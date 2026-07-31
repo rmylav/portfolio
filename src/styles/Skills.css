@@ -1,0 +1,48 @@
+.skills_main {
+    padding: 80px 5vw;
+    justify-content: flex-start;
+    color: #8892B0;
+    scroll-snap-align: start;
+    min-height: 100vh;
+}
+
+.skills_title {
+    color: aquamarine;
+    font-size: 40px;
+    padding-bottom: 2vw;
+    
+}
+
+.skills_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    border: 1px solid aquamarine;
+    padding: 1vw 0 1vw 2vw;
+}
+
+
+.skills_category_heading {
+    font-size: 26px;
+    padding-bottom: 1vw;
+}
+
+.skills_list {
+    font-size: 22px;
+    padding-top: 5px;
+}
+
+.skills_list_item {
+    list-style: none;
+    padding-left: 1rem;
+    padding-top: 1vw;
+    position: relative;
+    
+}
+
+.skills_list_item::before {
+    content: "▹";
+    color: aquamarine;
+    position: absolute;
+    left: 0;
+}

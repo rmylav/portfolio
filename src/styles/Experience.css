@@ -1,0 +1,45 @@
+.experience_full {
+    padding: 80px 5vw;
+    justify-content: flex-start;
+    color: #8892B0;
+    scroll-snap-align: start;
+    min-height: 100vh;
+}
+
+.experience_header {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1rem;
+
+
+}
+.exp_separator {
+    color: #8892B0;
+}
+.experience_title {
+    color: aquamarine;
+    font-size: 40px;
+    padding-bottom: 2vw;
+}
+
+.experience_list {
+
+}
+
+.experience_company {
+    font-size: 26px;
+}
+
+.experience_role{
+
+}
+
+.experience_time {
+
+}
+
+.experience_desc {
+    padding-bottom: 1vw;
+    padding-top: 1vw;
+}
