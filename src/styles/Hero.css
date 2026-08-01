@@ -5,7 +5,7 @@
     gap: 4vw;
     width: 100%;
     min-height: 80vh;
-    padding: 100px 5vw 0;
+    padding: 80px 5vw 0;
     display: flex;
     font-size: 22px;
     scroll-snap-align: start;
@@ -38,24 +38,24 @@
 }
 
 .desc_buttons {
+    flex-direction: row;
+    display: flex;
+    font-size: 16px;
     justify-content: space-between;
+    gap: 1vw;
     
 }
 
 .hero_button {
     cursor: pointer;
-    border: 1px solid;
-    border-radius: 4px aquamarine;
     align-items: flex-start;
-    padding: 12px 32px 10px;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: bolder;
     transition: all .25s cubic-bezier(.645, .045, .355, 1);
     display: inline-flex;
     color: #8892B0;
-    margin-right: 25px;
 }
 .hero_button:hover {
-    background-color: aquamarine;
-    color: #020c1b
+    font-size: 25px;
 }
+
