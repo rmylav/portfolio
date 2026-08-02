@@ -1,3 +1,9 @@
+:root {
+    --navy: #06080e;
+    --text: #e2d8c8;
+    --slate: #a0b0c4;
+    --teal: #c8924a;
+}
 * {
     margin: 0;
     padding: 0;
@@ -5,8 +11,8 @@
 }
 
 body {
-    background-color: #020c1b;;
-    color: #ccd6f6;
+    background-color: var(--navy);
+    color: var(--text);
     font-family: "Helvetica Neue", Arial, sans-serif;
 }
 

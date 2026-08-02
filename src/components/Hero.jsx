@@ -17,6 +17,8 @@ function Hero() {
     }, [phase])
     return(
         <div className="hero_main" id="hero">
+            <div className="hero_glow"></div>
+            <div className="hero_grid"></div>
             <PixelCanvas /> 
             
             <div className="hero_block">  

@@ -30,7 +30,7 @@ function PixelCanvas() {
                 const b = pixels[index + 2]
                 const brightness = (r + g + b) / 3
 
-                if (brightness > 40 && brightness < 250) {
+                if (brightness > 80 && brightness < 250) {
                     const charIndex = Math.floor((brightness / 255) * (chars.length - 1))
                     dots.push({
                         x: Math.random() * 300,
@@ -53,7 +53,7 @@ function PixelCanvas() {
                 dot.x += (dot.originX - dot.x) * 0.08
                 dot.y += (dot.originY - dot.y) * 0.08
                 if (Math.abs(dot.x - dot.originX) > 0.5) settled = false
-                ctx.fillStyle = `rgba(64, 224, 208, ${dot.alpha})`
+                ctx.fillStyle = `rgba(160, 176, 196, ${dot.alpha})`
                 ctx.fillText(dot.char, dot.x, dot.y)
             })
 

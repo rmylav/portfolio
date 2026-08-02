@@ -22,7 +22,7 @@ function Experience() {
                     ))}
                 </ul>
                 <div className="exp_detail">
-                    <h3 className="exp_role">{current.role} @ <span>{current.company}</span></h3>
+                    <h3 className="experience_title">{current.role}</h3>
                     <p className="exp_time">{current.time}</p>
                     <ul className="exp_list">
                         {current.desc.map((point, i) => (

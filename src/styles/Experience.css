@@ -1,64 +1,74 @@
 .experience_full {
     padding: 80px 5vw;
     justify-content: flex-start;
-    color: #8892B0;
+    color: var(--slate);
     scroll-snap-align: start;
     min-height: 100vh;
+    align-items: center;
+    position: relative;
+    display: flex;
 }
 
 .experience_header {
-    display: flex;
-    gap: 1rem;
-    align-items: center;
-    margin-bottom: 1rem;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    color: var(--teal);
+    font-size: 40px;
+    white-space: nowrap;
+    letter-spacing: 0.3em;
+    padding: 4vw 2vw 4vw 2vw;
+    border-left: 2px solid var(--slate);
 }
 
 .experience_title {
-    color: aquamarine;
-    font-size: 40px;
-    padding-bottom: 2vw;
+    color: var(--text);
+    font-size: 22px;
 }
 .experience_company {
-    font-size: 26px;
+    font-size: 22px;
+    color: var(--text);
 }
 
 
 .experience_content {
     display: flex;
     gap: 2rem;
+    align-items: flex-start;
 }
 
 .exp_sidebar {
     list-style: none;
     padding: 0;
     min-width: 160px;
-    border-right: 2px solid #8892B0;
+    position:sticky;
+    top: 30vh;
+    
 }
 
 .exp_tab {
     padding: 0.75rem 1.25rem;
     cursor: pointer;
-    color: #8892B0;
+    color: var(--slate);
     font-size: 0.9rem;
     transition: all 0.2s ease;
 }
 
 .exp_tab:hover {
-    color: aquamarine;
+    color: var(--teal);
     background: rgba(64, 224, 208, 0.05);
 }
 
 .exp_tab.active {
-    color: aquamarine;
-    border-left: 2px solid aquamarine;
+    color: var(--teal);
     margin-left: -2px;
 }
 
 .exp_detail {
     flex: 1;
     gap: 1vw;
+    line-height: 1.8;
 }
 
 .exp_role span {
-    color: aquamarine;
+    color: var(--text);
 }
