@@ -64,7 +64,7 @@ function PixelCanvas() {
     }
 }, [])
 
-    return <canvas ref={canvasRef} className="pixel_canvas" />
+    return <canvas ref={canvasRef} className="pixel_canvas"/>
 }
 
 export default PixelCanvas

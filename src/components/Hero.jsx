@@ -19,10 +19,11 @@ function Hero() {
         <div className="hero_main" id="hero">
             <div className="hero_glow"></div>
             <div className="hero_grid"></div>
-            <PixelCanvas /> 
-            
             <div className="hero_block">  
-                <h1 className="hero_name">Rekha Mylav</h1>             
+                <h1 className="hero_name">
+                    Rekha<br />
+                    <em>Mylav</em>
+                    </h1>             
                 <div className="hero_desc_container">
                     <div className="hero_desc_row">
                         <p className={`hero_desc ${phase >= 1 ? "visible" : ""}`}>{desc[0]}</p>
@@ -41,7 +42,25 @@ function Hero() {
                     </a>
                 </div>                      
             </div>
-            
+            <div className="hero_right">
+                <div style={{paddingBottom: "2vw", position: "relative", zIndex: 1}}>
+                <PixelCanvas /> 
+                </div>
+                <div className="hero_stats">
+                    <div className="stat">
+                        <div className="stat_num">10+</div>
+                        <div className="stat_label">Years Experience</div>
+                    </div>
+                    <div className="stat">
+                        <div className="stat_num">20k+</div>
+                        <div className="stat_label">Enterprise Users</div>
+                    </div>
+                    <div className="stat">
+                        <div className="stat_num">30+</div>
+                        <div className="stat_label">Technologies</div>
+                    </div>
+                </div>
+            </div>    
         </div>
     )
 }
