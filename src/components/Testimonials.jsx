@@ -3,7 +3,7 @@ import "../styles/Testimonials.css"
 
 function Testimonials() {
     return(
-        <div className="testimonials_main">
+        <div className="testimonials_main" id="testimonials">
             <h2 className="testimonials_header"> Testimonials </h2>
             <div className="testimonials_content">
             {testimonials.map((testimonial, index) => ( 

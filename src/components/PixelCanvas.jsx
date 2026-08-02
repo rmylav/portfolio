@@ -16,9 +16,9 @@ function PixelCanvas() {
     let dots = []
 
     img.onload = () => {
-        canvas.width = 300
-        canvas.height = 350
-        ctx.drawImage(img, 0, 0, 300, 350)
+        canvas.width = 280
+        canvas.height = 320
+        ctx.drawImage(img, 0, 0, 280, 320)
         const pixels = ctx.getImageData(0, 0, 300, 350).data
         ctx.clearRect(0, 0, canvas.width, canvas.height)
 

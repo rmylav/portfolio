@@ -1,7 +1,7 @@
 import "../styles/About.css"
 function About() {
     return(
-        <div className="about_full">
+        <div className="about_full" id="about">
             <h2 className="about_title">About</h2>
             <p className="about_desc">I'm a Senior Software Engineer with 10+ years of experience building 
             scalable, high-performance web applications and microservices. My journey — from Business 

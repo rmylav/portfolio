@@ -3,19 +3,19 @@ import "../styles/Skills.css"
 
 function Skills(){
     return (
-        <div className="skills_main">
+        <div className="skills_main" id="skills">
             <h2 className="skills_title">Skills</h2>
                 <div className="skills_grid">
-                    {skills.map(skill => (
-                    <div>                      
-                        <h3 className="skills_category_heading">{skill.category}</h3>
-                            <ul className="skills_list">
-                                {skill.items.map(item => (
-                                    <li className="skills_list_item">{item}</li>
-                                ))}
-                            </ul>               
-                    </div>
-                    ))}                    
+                            {skills.map((skill, index) => (
+                            <div className="skill_category" key={index}>
+                                <h3 className="skill_cat_name">{skill.category}</h3>
+                                <div className="skill_tags">
+                                    {skill.items.map((item, i) => (
+                                        <span className="skill_tag" key={i}>{item}</span>
+                                    ))}
+                                </div>
+                            </div>
+                        ))}                    
                 </div>   
         </div>            
     )

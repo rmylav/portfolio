@@ -11,35 +11,54 @@
     gap: 1rem;
     align-items: center;
     margin-bottom: 1rem;
-
-
 }
-.exp_separator {
-    color: #8892B0;
-}
+
 .experience_title {
     color: aquamarine;
     font-size: 40px;
     padding-bottom: 2vw;
 }
-
-.experience_list {
-
-}
-
 .experience_company {
     font-size: 26px;
 }
 
-.experience_role{
 
+.experience_content {
+    display: flex;
+    gap: 2rem;
 }
 
-.experience_time {
-
+.exp_sidebar {
+    list-style: none;
+    padding: 0;
+    min-width: 160px;
+    border-right: 2px solid #8892B0;
 }
 
-.experience_desc {
-    padding-bottom: 1vw;
-    padding-top: 1vw;
+.exp_tab {
+    padding: 0.75rem 1.25rem;
+    cursor: pointer;
+    color: #8892B0;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.exp_tab:hover {
+    color: aquamarine;
+    background: rgba(64, 224, 208, 0.05);
+}
+
+.exp_tab.active {
+    color: aquamarine;
+    border-left: 2px solid aquamarine;
+    margin-left: -2px;
+}
+
+.exp_detail {
+    flex: 1;
+    gap: 1vw;
+}
+
+.exp_role span {
+    color: aquamarine;
 }
