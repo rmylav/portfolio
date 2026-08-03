@@ -53,7 +53,7 @@ function PixelCanvas() {
                 dot.x += (dot.originX - dot.x) * 0.08
                 dot.y += (dot.originY - dot.y) * 0.08
                 if (Math.abs(dot.x - dot.originX) > 0.5) settled = false
-                ctx.fillStyle = `rgba(160, 176, 196, ${dot.alpha})`
+                ctx.fillStyle = `rgba(180, 161, 155, ${dot.alpha})`
                 ctx.fillText(dot.char, dot.x, dot.y)
             })
 

@@ -3,8 +3,12 @@ import "../styles/Testimonials.css"
 
 function Testimonials() {
     return(
-        <div className="testimonials_main" id="testimonials">
-            <h2 className="testimonials_header"> Recommendations </h2>
+        <div className="testimonials_main section_container" id="recommendations">
+            <div className="test_label">
+                <h2 className="test_header"> recommendations </h2>
+                <div className="test_vline"></div>
+            </div> 
+            
             <div className="test-grid">
             {testimonials.map((testimonial, index) => ( 
                     <div className="test-card" key={index}>

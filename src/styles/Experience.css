@@ -7,68 +7,176 @@
     align-items: center;
     position: relative;
     display: flex;
+    gap: 2vw;
+}
+
+.experience_label {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    height: 100%;
+    min-height: 400px;
+}
+
+.experience_vline {
+    margin-left: 3vw;
+    width: 1px;
+    flex: 1;
 }
 
 .experience_header {
     writing-mode: vertical-rl;
     transform: rotate(180deg);
     color: var(--teal);
+    font-family: 'Cormorant Garamond', serif;
     font-size: 40px;
     white-space: nowrap;
     letter-spacing: 0.3em;
-    padding: 4vw 2vw 4vw 2vw;
-    border-left: 2px solid var(--slate);
+    font-weight: 300;
+    padding-bottom: 1rem;
+    text-align: center;
 }
-
-.experience_title {
-    color: var(--text);
-    font-size: 22px;
-}
-.experience_company {
-    font-size: 22px;
-    color: var(--text);
-}
-
 
 .experience_content {
     display: flex;
-    gap: 2rem;
-    align-items: flex-start;
-}
-
-.exp_sidebar {
-    list-style: none;
-    padding: 0;
-    min-width: 160px;
-    position:sticky;
-    top: 30vh;
-    
-}
-
-.exp_tab {
-    padding: 0.75rem 1.25rem;
-    cursor: pointer;
-    color: var(--slate);
-    font-size: 0.9rem;
-    transition: all 0.2s ease;
-}
-
-.exp_tab:hover {
-    color: var(--teal);
-    background: rgba(64, 224, 208, 0.05);
-}
-
-.exp_tab.active {
-    color: var(--teal);
-    margin-left: -2px;
-}
-
-.exp_detail {
+    flex-direction: column;
     flex: 1;
-    gap: 1vw;
-    line-height: 1.8;
 }
 
-.exp_role span {
+.exp_timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.exp_timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: .6rem;
+    bottom: 1rem;
+    width: 1px;
+    background: linear-gradient(to bottom, var(--teal) 0%, rgba(160,176,196,0.2) 60%, transparent 100%);
+}
+
+.exp_item {
+    padding: 0 0 3.5rem 2.8rem;
+    position: relative;
+}
+
+.exp_item::before {
+    content: '';
+    position: absolute;
+    left: -4.5px;
+    top: .6rem;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--teal);
+    box-shadow: 0 0 14px rgba(200,146,74,.5), 0 0 2px var(--teal);
+}
+
+.exp_meta {
+    display: flex;
+    align-items: baseline;
+    gap: 1.1rem;
+    margin-bottom: .5rem;
+    flex-wrap: wrap;
+}
+
+.exp_period {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: .7rem;
+    letter-spacing: .12em;
+    color: var(--teal);
+}
+
+.exp_company {
+    font-size: .78rem;
+    color: var(--slate);
+    letter-spacing: .04em;
+}
+
+.exp_role {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.55rem;
+    font-weight: 400;
     color: var(--text);
+    margin-bottom: 1.1rem;
+}
+
+.exp_list {
+    display: flex;
+    flex-direction: column;
+    gap: .65rem;
+}
+
+.exp_list li {
+    font-size: .9rem;
+    color: var(--slate);
+    padding-left: 1.3rem;
+    position: relative;
+    line-height: 1.65;
+    list-style: none;
+}
+
+.exp_list li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--teal);
+    opacity: .5;
+}
+
+.ach_eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: .68rem;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.ach_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.4rem;
+    margin-top: 1rem;
+}
+
+.ach_card {
+    padding: 1.8rem;
+    border: 1px solid rgba(160, 176, 196, 0.15);
+    background: rgba(255, 255, 255, 0.02);
+    position: relative;
+    overflow: hidden;
+    transition: border-color .25s;
+}
+
+.ach_card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--teal), transparent);
+}
+
+.ach_card:hover {
+    border-color: rgba(200, 146, 74, .45);
+}
+
+.ach_text {
+    font-family: 'DM Sans', sans-serif;
+    font-size: .9rem;
+    color: var(--slate);
+    line-height: 1.7;
+}
+
+.ach_highlight {
+    color: var(--teal);
+    font-weight: 500;
 }
