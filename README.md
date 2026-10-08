@@ -1,16 +1,56 @@
-# React + Vite
+# Rekha Mylav — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio site: a single-page React app covering my background, skills, experience and recommendations.
 
-Currently, two official plugins are available:
+**Live site:** [rmylav.github.io/portfolio](https://rmylav.github.io/portfolio)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech stack
 
-## React Compiler
+- **React 19** with function components and hooks
+- **Vite** for development and builds
+- **Plain CSS**, one stylesheet per component, plus global styles
+- **react-icons** for contact icons
+- **GitHub Pages** for hosting, deployed with the `gh-pages` package
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- **Animated hero intro:** the tagline lines fade in one after another, driven by `useState` and a `useEffect` timer that is cleared on each step.
+- **ASCII portrait:** `PixelCanvas` draws my photo onto a `<canvas>`, samples each pixel's brightness, and maps it to a character. The characters start at random positions and animate into place with `requestAnimationFrame`.
+- **Scroll-aware navigation:** the nav bar changes style after scrolling, and an `IntersectionObserver` highlights the section currently in view.
+- **Data-driven sections:** experience, achievements, skills and recommendations live in `src/data/` as plain arrays, so content changes don't touch component code.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project structure
+
+```
+src/
+├── components/   # One component per section (Nav, Hero, About, Skills, ...)
+├── data/         # Content: experience, achievements, skills, testimonials
+├── styles/       # One CSS file per component, plus global.css
+├── assets/       # Profile photo used by the ASCII portrait
+├── App.jsx       # Page layout: composes the sections in order
+└── main.jsx      # Entry point
+```
+
+## Running locally
+
+Requires Node.js 20 or later.
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the local URL Vite prints.
+
+## Deploying
+
+```bash
+npm run deploy
+```
+
+This builds the site into `dist/` and publishes it to the `gh-pages` branch, which GitHub Pages serves. The `base: '/portfolio/'` setting in `vite.config.js` makes asset paths work under the `/portfolio/` subpath.
+
+## Contact
+
+- Email: [r.mylav@gmail.com](mailto:r.mylav@gmail.com)
+- LinkedIn: [linkedin.com/in/rekhamylav](https://linkedin.com/in/rekhamylav)
